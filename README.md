@@ -2,6 +2,8 @@
 
 **An original full-stack software engineering portfolio project by Umud Alizada.**
 
+[**Live demo → ArenaPass**](https://arenapass.onrender.com/) · [Service health](https://arenapass.onrender.com/healthz)
+
 Explore Araz Horizon Arena, a fictional football stadium in Nakhchivan, Azerbaijan. Select a match, explore the venue in 3D, choose an individual seat, preview its field view, and complete a simulated ticket purchase or resale.
 
 ![ArenaPass interactive stadium](preview/arena-overview.png)
