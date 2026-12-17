@@ -1,0 +1,9 @@
+{
+  "name":"arenapass",
+  "version":"3.0.0",
+  "private":true,
+  "type":"module",
+  "description":"Interactive 3D ticketing and resale demo",
+  "scripts":{"start":"node server.mjs","test":"node --test tests/flow.test.mjs"},
+  "engines":{"node":">=20"}
+}

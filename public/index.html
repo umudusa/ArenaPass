@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#101a1c"><title>ArenaPass — Your seat awaits</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="topbar"><a href="/" class="brand"><span class="logo"><svg viewBox="0 0 38 38" aria-hidden="true"><path d="M8 28 18.5 8 30 28h-6l-5.5-10L13 28Z" fill="currentColor"/><path d="M16 26h5v4h-5z" fill="currentColor"/></svg></span>arena<span class="brand-accent">pass.</span></a><nav aria-label="Main"><button data-page="arena" class="nav active">Explore</button><button data-page="market" class="nav">Marketplace</button><button data-page="wallet" class="nav">My tickets <span id="wallet-count" class="count">0</span></button></nav><span class="demo-indicator"><i></i> Demo experience</span></header>
+<main>
+<section id="arena-page" class="page">
+<div class="intro"><div><div class="eyebrow">THE MATCHDAY EXPERIENCE</div><h1>Find your <em>perfect seat.</em></h1><p>Explore the arena. See the view. Make it yours.</p></div><button class="outline mobile-events" id="toggle-events">Matches ▾</button></div>
+<div class="arena-layout">
+<aside id="event-panel" class="events-panel"><div class="section-label"><h2>Upcoming matches</h2><span>03</span></div><div id="events"></div><div class="venue-note"><span class="venue-icon">◉</span><div><strong>Araz Horizon Arena</strong><small>Nakhchivan, Azerbaijan · Original fictional venue</small></div></div><div class="mini-note">Original architectural concept · 26,088 bookable seats across two tiers.</div></aside>
+<section class="stage" aria-label="Interactive stadium">
+<div class="stage-top"><div><div class="live-indicator"><i></i> INTERACTIVE 3D</div><h2 id="stage-title">Araz Horizon Arena</h2><span id="stage-subtitle">Choose a stand to begin</span></div><button class="icon-button" id="light-button" aria-label="Switch day and night" title="Switch day and night">☀</button></div>
+<canvas id="stadium" aria-label="3D stadium. Use the stand, block and seat buttons for keyboard access."></canvas>
+<div class="stage-controls"><button class="icon-button" id="reset-camera" title="Reset camera" aria-label="Reset camera">⌖</button><button class="icon-button" id="zoom-in" title="Zoom in" aria-label="Zoom in">+</button><button class="icon-button" id="zoom-out" title="Zoom out" aria-label="Zoom out">−</button></div>
+<div class="stage-tier-switch" id="stage-tier-switch" aria-label="Seating level" role="group"><button data-tier="lower" class="active" aria-pressed="true">Lower tier</button><button data-tier="upper" aria-pressed="false">Upper tier</button></div>
+<div class="stage-footer"><span id="scene-hint">Drag to orbit · Scroll to zoom</span><span class="compass">N ↑</span></div>
+</section>
+<aside class="booking"><div class="booking-header"><div class="section-label"><h2>Your seat</h2><span id="step-count">01 / 04</span></div><div id="steps" class="steps"></div></div><div id="selection"></div><div id="booking-footer" class="booking-footer"></div></aside>
+</div>
+</section>
+<section id="market-page" class="page hidden"><div class="intro"><div><div class="eyebrow">FAN TO FAN</div><h1>Ticket <em>marketplace.</em></h1><p>Find the seat you missed or resell a ticket you own.</p></div><button class="primary" id="market-wallet">Sell a ticket</button></div><div class="market-toolbar"><label>Match <select id="market-filter"><option value="">All matches</option></select></label><label>Sort <select id="market-sort"><option value="price">Lowest price</option><option value="recent">Newest first</option></select></label></div><div id="market-list" class="tile-grid"></div></section>
+<section id="wallet-page" class="page hidden"><div class="intro"><div><div class="eyebrow">YOUR MATCHDAY</div><h1>My <em>tickets.</em></h1><p>Your seats, entry codes and resale listings in one place.</p></div><button class="primary" id="wallet-explore">Explore matches</button></div><div id="wallet-list" class="tile-grid"></div></section>
+</main>
+<footer><span>© 2027 ArenaPass · Concept experience</span><span>Secure local demo · No actual charges</span></footer>
+<div id="toast" role="status" class="toast hidden"></div>
+<dialog id="modal"><div id="modal-content"></div></dialog>
+<script type="module" src="/app.js"></script>
+</body></html>
